@@ -1,0 +1,10 @@
+{
+  "profiles": [],
+  "ac_profile": "Extreme OC",
+  "dc_profile": "Battery Max Life",
+  "enforce": false,
+  "startup": false,
+  "poll_seconds": 1,
+  "acer_sensors": true,
+  "last_profile": "Turbo"
+}
