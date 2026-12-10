@@ -6,5 +6,5 @@
   "startup": false,
   "poll_seconds": 1,
   "acer_sensors": true,
-  "last_profile": "Turbo"
+  "last_profile": "Ultra CPU"
 }
